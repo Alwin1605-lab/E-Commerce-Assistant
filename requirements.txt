@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+requests
+python-dotenv
+scikit-learn
+bcrypt
+pymongo
+twilio
+tensorflow-cpu

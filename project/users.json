@@ -1,0 +1,24 @@
+{
+  "Alwin": {
+    "password": "$2b$12$GRKq0LqKSVrk3pSmFPY9ce7KDRBfTuwI7BSwEz0F7/9x5LQ5f85jS",
+    "role": "admin",
+    "profile": {
+      "email": "",
+      "phone": "",
+      "address": "",
+      "company": "",
+      "notes": ""
+    }
+  },
+  "Saravana": {
+    "password": "$2b$12$sW7Z8qZSq2SkOq4dkky0UOtrWLpX921T2WiW88E2Ur2GHyOiHjntu",
+    "role": "owner",
+    "profile": {
+      "email": "",
+      "phone": "",
+      "address": "",
+      "company": "",
+      "notes": ""
+    }
+  }
+}
